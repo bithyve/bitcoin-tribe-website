@@ -71,46 +71,38 @@ p {
 .brand {
     display: inline-flex;
     align-items: center;
-    gap: 14px;
-    font-size: 1rem;
-    font-weight: 700;
-    letter-spacing: 0.01em;
+    gap: 0;
 }
 
 .brand__mark {
     display: inline-grid;
     place-items: center;
-    width: 36px;
-    height: 36px;
-    border-radius: 11px;
-    border: 1px solid rgba(0, 232, 255, 0.65);
-    box-shadow: inset 0 0 0 1px rgba(249, 163, 27, 0.15);
+    width: clamp(128px, 16vw, 170px);
+    height: 42px;
     position: relative;
-    background: linear-gradient(145deg, rgba(0, 8, 25, 0.86), rgba(16, 10, 41, 0.92));
 }
 
 .brand__mark::before {
-    content: '';
-    position: absolute;
-    inset: -1px;
-    border-radius: inherit;
-    padding: 1px;
-    background: linear-gradient(135deg, #00d8ff, #1b4bff, #ff7d00);
-    -webkit-mask:
-        linear-gradient(#fff 0 0) content-box,
-        linear-gradient(#fff 0 0);
-    -webkit-mask-composite: xor;
-    mask:
-        linear-gradient(#fff 0 0) content-box,
-        linear-gradient(#fff 0 0);
-    mask-composite: exclude;
+    content: none;
+}
+
+.brand__mark::after {
+    content: none;
+}
+
+.brand__logo-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: left center;
 }
 
 .brand__mark-b {
-    font-size: 1.75rem;
-    font-weight: 800;
+    font-size: 2.3rem;
+    font-weight: 700;
     line-height: 1;
-    background: linear-gradient(180deg, #ff6940 0 34%, #39d39a 34% 67%, #2892ff 67% 100%);
+    background: linear-gradient(180deg, #ff5a61 0 30%, #45d487 50%, #1d84ff 100%);
     -webkit-background-clip: text;
     color: transparent;
 }
@@ -125,7 +117,7 @@ p {
 }
 
 .brand__text {
-    font-size: 1rem;
+    font-size: 1.02rem;
     font-weight: 700;
 }
 

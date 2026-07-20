@@ -17,11 +17,14 @@ const Header = () => {
     return (
         <header className="site-header">
             <div className="container site-header__inner">
-                <Link href="/" className="brand" aria-label="Bitcoin Tribe home">
+                <Link href="/" className="brand" aria-label="bitcoin Tribe home">
                     <span className="brand__mark" aria-hidden="true">
-                        <span className="brand__mark-b">B</span>
+                        <img
+                            src="/assets/home/logo-header.png"
+                            alt=""
+                            className="brand__logo-image"
+                        />
                     </span>
-                    <span className="brand__text">Bitcoin Tribe</span>
                 </Link>
                 <nav className="site-nav" aria-label="Primary">
                     {navigationItems.map((item) => {
