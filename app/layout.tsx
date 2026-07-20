@@ -6,6 +6,11 @@ import Header from '../components/header';
 export const metadata: Metadata = {
     title: 'Bitcoin Tribe',
     description: 'Bitcoin Tribe community website.',
+    icons: {
+        icon: '/assets/brand/favicon.png',
+        shortcut: '/assets/brand/favicon.png',
+        apple: '/assets/brand/favicon.png',
+    },
 };
 
 type RootLayoutProps = {
